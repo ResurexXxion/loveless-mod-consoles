@@ -2,3 +2,6 @@
 KCD2Console-data/
 KenshiConsole-data/
 mass-effect-le/data/
+console-2.0/data/
+__pycache__/
+*.pyc

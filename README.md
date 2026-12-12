@@ -12,7 +12,13 @@ Live log consoles for heavily modded PC games. Each one is a single PowerShell s
 | Kenshi | [`kenshi/`](kenshi/) | 1.2, used on a ~1,400-mod install |
 | Mass Effect 1 Legendary Edition | [`mass-effect-le/`](mass-effect-le/) | beta |
 
-## What they do (all three)
+**Coming next: Console 2.0** ([`console-2.0/`](console-2.0/), development preview). One Python console for twelve
+games: Elden Ring (Convergence), Farming Simulator 25, S.T.A.L.K.E.R. G.A.M.M.A., Hellgate: London, Kenshi, Kingdom
+Come: Deliverance II, Mass Effect Legendary Edition, RimWorld, Skyrim (LoreRim), Sons of the Forest, Subnautica and
+Terraria (tModLoader). It runs from source for now (Python 3.8+); see its README. The 1.x consoles above stay the stable
+ones until 2.0 is released.
+
+## What the 1.x consoles do (all three)
 
 - **Live window:** one line per event, colour-coded, with load phases and timings. Repeated errors are counted instead of flooding the screen.
 - **Setup checks:** load order vs. what's on disk, game-version mismatches, missing or disabled mods.
